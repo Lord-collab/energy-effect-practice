@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                            http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <include file="changelog/001-schema.sql"                 relativeToChangelogFile="true"/>
+    <include file="changelog/002-views.sql"                  relativeToChangelogFile="true"/>
+    <include file="changelog/003-functions.sql"              relativeToChangelogFile="true"/>
+    <include file="changelog/004-triggers.sql"               relativeToChangelogFile="true"/>
+    <include file="changelog/005-indexes.sql"                relativeToChangelogFile="true"/>
+    <include file="changelog/006-roles_notifications.sql"    relativeToChangelogFile="true"/>
+    <include file="changelog/007-search_vector.sql"          relativeToChangelogFile="true"/>
+    <include file="changelog/008-simulation_budget.sql"      relativeToChangelogFile="true"/>
+    <include file="changelog/009-daily_streak_jokers.sql"    relativeToChangelogFile="true"/>
+    <include file="changelog/010-belarus_tariffs_and_byn.sql" relativeToChangelogFile="true"/>
+    <include file="changelog/011-quiz_byn_tariffs.sql"       relativeToChangelogFile="true"/>
+    <include file="changelog/012-question_links.sql"         relativeToChangelogFile="true"/>
+    <include file="changelog/013-db_users.sql"               relativeToChangelogFile="true"/>
+
+</databaseChangeLog>

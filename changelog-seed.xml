@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                            http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <include file="changelog/seed/01_reference.sql"                   relativeToChangelogFile="true"/>
+    <include file="changelog/seed/02_appliances.sql"                  relativeToChangelogFile="true"/>
+    <include file="changelog/seed/03_rooms.sql"                       relativeToChangelogFile="true"/>
+    <include file="changelog/seed/04_achievements.sql"                relativeToChangelogFile="true"/>
+    <include file="changelog/seed/05_questions_lighting.sql"          relativeToChangelogFile="true"/>
+    <include file="changelog/seed/06_questions_appliances.sql"        relativeToChangelogFile="true"/>
+    <include file="changelog/seed/07_questions_heating_water.sql"     relativeToChangelogFile="true"/>
+    <include file="changelog/seed/08_questions_grid_tariffs.sql"      relativeToChangelogFile="true"/>
+    <include file="changelog/seed/09_questions_renewable_ecology.sql" relativeToChangelogFile="true"/>
+    <include file="changelog/seed/10_questions_audit.sql"             relativeToChangelogFile="true"/>
+    <include file="changelog/seed/11_demo.sql"                        relativeToChangelogFile="true"/>
+    <include file="changelog/seed/12_question_links.sql"              relativeToChangelogFile="true"/>
+
+</databaseChangeLog>
